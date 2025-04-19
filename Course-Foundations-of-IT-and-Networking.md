@@ -1,43 +1,61 @@
-# Quarter 1: Core Setup + Networking Basics
+# Foundations of IT & Networking
 
-Quarter 1 focuses on building foundational knowledge and skills in IT fundamentals, networking, and Linux - essential components for cybersecurity professionals.
+This course establishes the core technical infrastructure knowledge needed for cybersecurity professionals. You'll build your own home lab using virtualization, install operating systems, create virtual machines, and learn basic command line operations.
 
-## Courses in This Quarter
+## Course Overview
 
-* [[Course-Foundations-of-IT-and-Networking]]
-* [[Course-Intro-to-Cisco-Networking-I]]
-* [[Course-Linux-for-Security-Pros]]
-* [[Course-Hands-on-Lab-Hours-Q1]]
+**Format:** Lab-intensive with hands-on exercises
+**Primary Lab:** Build a virtual network using VMware/VirtualBox
+
+## Course Modules
+
+* [[Module-IT-Hardware-Fundamentals]]
+* [[Module-Operating-System-Basics]]
+* [[Module-Virtualization-Technologies]]
+* [[Module-Basic-Networking-Concepts]]
+* [[Module-Command-Line-Essentials]]
 
 ## Learning Outcomes
 
-By the end of Quarter 1, you will be able to:
+By the end of this course, you will be able to:
 
-1. Build and configure a virtual lab environment using virtualization technologies
-2. Understand and implement basic networking concepts, including IP addressing and subnetting
-3. Configure basic Cisco routers and switches using industry-standard tools
-4. Install, manage, and secure Linux operating systems
-5. Use command-line interfaces effectively in both Windows and Linux environments
+1. Identify and explain the purpose of essential computer hardware components
+2. Install and configure Windows and Linux operating systems
+3. Create and manage virtual machines using VMware or VirtualBox
+4. Understand fundamental networking concepts including IP addressing
+5. Navigate and perform basic operations using command-line interfaces
+6. Build a fully functional virtual network in a lab environment
 
-## Key Technologies Introduced
+## Key Terms
 
-* [[Term-Virtualization-Platforms]] (VMware, VirtualBox)
-* [[Term-Cisco-Networking-Tools]] (Packet Tracer, GNS3)
-* [[Term-Linux-Command-Line]]
-* [[Term-Network-Protocols]]
+* [[Term-Virtualization]]
+* [[Term-Operating-System]]
+* [[Term-IP-Addressing]]
+* [[Term-Virtual-Machine]]
+* [[Term-Command-Line-Interface]]
 
-## Essential Diagrams
+## Lab Exercises
 
-* [[Diagram-Basic-Network-Topology]]
-* [[Diagram-OSI-Model]]
-* [[Diagram-IP-Addressing-and-Subnetting]]
-
-## Core Labs
-
+* [[Lab-Computer-Hardware-Identification]]
+* [[Lab-Windows-and-Linux-Installation]]
+* [[Lab-Creating-Virtual-Machines]]
+* [[Lab-Basic-Network-Configuration]]
+* [[Lab-Command-Line-Navigation]]
 * [[Lab-Building-a-Virtual-Network]]
-* [[Lab-Configuring-Cisco-Routers]]
-* [[Lab-Building-a-Dual-Boot-Linux-System]]
+
+## Required Tools
+
+* Personal computer capable of running virtualization software
+* [[Tool-Virtualization-Software|VMware Workstation/Player or VirtualBox]]
+* Windows 10/11 ISO (provided)
+* Linux distribution ISO (provided)
+
+## Additional Resources
+
+* [[Resource-Computer-Hardware-Tutorial]]
+* [[Resource-Virtualization-Best-Practices]]
+* [[Resource-Command-Line-Cheat-Sheet]]
 
 ---
 
-[[Home]] | [[Quarter-2-Networking-Deep-Dive-and-Security-Basics|Next: Quarter 2]]
+[[Quarter-1-Core-Setup-and-Networking-Basics|Back to Quarter 1]] | [[Course-Intro-to-Cisco-Networking-I|Next Course: Intro to Cisco Networking I]]
