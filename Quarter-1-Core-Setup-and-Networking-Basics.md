@@ -40,4 +40,4 @@ By the end of Quarter 1, you will be able to:
 
 ---
 
-[[Home|Back to Home]] | [[Quarter-2-Networking-Deep-Dive-and-Security-Basics|Next: Quarter 2]]
+[[Back to Home|Home]] | [[Quarter-2-Networking-Deep-Dive-and-Security-Basics|Next: Quarter 2]]
