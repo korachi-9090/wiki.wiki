@@ -88,6 +88,6 @@ Examples | VMware ESXi, Hyper-V Server | VMware Workstation, VirtualBox
 <li>[[Term-Nested-Virtualization]]</li>
 </ul>
 <hr>
-<p>[[Module-Virtualization-Technologies|Back to Module: Virtualization Technologies]] | [[Topic-VMware-Tools|Next Topic: VMware Tools]]</p></body></html><!--EndFragment-->
+<p>[[Module-Virtualization-Technologies]] | [[Topic-VMware-Tools|Next Topic: VMware Tools]]</p></body></html><!--EndFragment-->
 </body>
 </html>
