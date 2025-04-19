@@ -58,4 +58,4 @@ By the end of this course, you will be able to:
 
 ---
 
-[[Quarter-1-Core-Setup-and-Networking-Basics|Back to Quarter 1]] | [[Course-Intro-to-Cisco-Networking-I|Next Course: Intro to Cisco Networking I]]
+[[Quarter-1-Core-Setup-and-Networking-Basics]] | [[Course-Intro-to-Cisco-Networking-I|Next Course: Intro to Cisco Networking I]]
