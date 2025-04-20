@@ -1,5 +1,3 @@
-# Course: Intro to Cisco Networking I - Routing & Switching Basics
-
 This course introduces foundational networking concepts and practical skills needed to configure, manage, and troubleshoot Cisco routers and switches in small network environments. Students will gain hands-on experience with network hardware using industry-standard tools and the Cisco IOS command-line interface.
 
 ## Course Overview
