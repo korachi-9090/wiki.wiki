@@ -4,7 +4,7 @@ Quarter 1 focuses on building foundational knowledge and skills in IT fundamenta
 
 ## Courses in This Quarter
 
-* [[Course-Foundations-of-IT-and-Networking]]
+* [[Foundations-of-IT-and-Networking]]
 * [[Course-Intro-to-Cisco-Networking-I]]
 * [[Course-Linux-for-Security-Pros]]
 * [[Course-Hands-on-Lab-Hours-Q1]]
