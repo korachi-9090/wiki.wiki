@@ -174,4 +174,73 @@ graph TB
 
 ```mermaid
 graph LR
-    sub
+    subgraph "Initial Documentation"
+        ID1[Alert Details] --> ID2[Initial Assessment]
+        ID2 --> ID3[Incident Declaration]
+    end
+    
+    subgraph "Ongoing Documentation"
+        OD1[Investigation Notes] --> OD2[Evidence Collection]
+        OD2 --> OD3[Containment Actions]
+        OD3 --> OD4[Eradication Steps]
+    end
+    
+    subgraph "Final Documentation"
+        FD1[Incident Summary] --> FD2[Timeline of Events]
+        FD2 --> FD3[Technical Details]
+        FD3 --> FD4[Remediation Actions]
+        FD4 --> FD5[Lessons Learned]
+    end
+    
+    ID3 --> OD1
+    OD4 --> FD1
+    
+    classDef initial fill:#e6f7ff,stroke:#1890ff,stroke-width:2px;
+    classDef ongoing fill:#fff2e8,stroke:#fa541c,stroke-width:2px;
+    classDef final fill:#f6ffed,stroke:#52c41a,stroke-width:2px;
+    
+    class ID1,ID2,ID3 initial;
+    class OD1,OD2,OD3,OD4 ongoing;
+    class FD1,FD2,FD3,FD4,FD5 final;
+```
+
+## Incident Response Team Structure
+
+```mermaid
+graph TD
+    IR[Incident Response Manager] --> TC[Technical Coordinator]
+    IR --> CC[Communications Coordinator]
+    IR --> LC[Legal Coordinator]
+    
+    TC --> FA[Forensic Analysts]
+    TC --> MA[Malware Analysts]
+    TC --> NA[Network Analysts]
+    TC --> SA[System Analysts]
+    
+    CC --> IC[Internal Communications]
+    CC --> EC[External Communications]
+    CC --> MC[Management Communications]
+    
+    LC --> RP[Regulatory Compliance]
+    LC --> EP[Evidence Preservation]
+    LC --> LR[Legal Review]
+    
+    classDef manager fill:#f5222d,color:white;
+    classDef coordinator fill:#fa8c16,color:white;
+    classDef specialist fill:#52c41a;
+    
+    class IR manager;
+    class TC,CC,LC coordinator;
+    class FA,MA,NA,SA,IC,EC,MC,RP,EP,LR specialist;
+```
+
+## Related Diagrams
+
+* [[Digital Forensics Process|Diagram-Digital-Forensics-Process]]
+* [[Threat Detection Lifecycle|Diagram-Threat-Detection-Lifecycle]]
+* [[Security Monitoring Architecture|Diagram-Security-Monitoring-Architecture]]
+* [[Malware Analysis Workflow|Diagram-Malware-Analysis-Workflow]]
+
+---
+
+[[Back to Incident Response and Malware Analysis|Course-Incident-Response-and-Malware-Analysis]]
