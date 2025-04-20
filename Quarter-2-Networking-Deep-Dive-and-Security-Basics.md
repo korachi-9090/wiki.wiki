@@ -4,9 +4,9 @@ Quarter 2 builds upon the foundational knowledge from Quarter 1, diving deeper i
 
 ## Courses in This Quarter
 
-* [[Course-Cisco-Networking-II]] - Advanced switching, routing, and wireless networking
-* [[Course-Network-Security-Essentials]] - Introduction to firewalls, access control, and intrusion detection
-* [[Course-Windows-Server-Fundamentals]] - Active Directory, DNS, DHCP, and server management
+* [[Cisco Networking II: Switching & WAN|Course-Cisco-Networking-II]] - Advanced switching, routing, and wireless networking
+* [[Network Security Essentials|Course-Network-Security-Essentials]] - Introduction to firewalls, access control, and intrusion detection
+* [[Windows Server Fundamentals|Course-Windows-Server-Fundamentals]] - Active Directory, DNS, DHCP, and server management
 
 ## Learning Outcomes
 
