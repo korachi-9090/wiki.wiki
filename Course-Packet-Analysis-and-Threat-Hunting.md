@@ -43,6 +43,7 @@ By the end of this course, you will be able to:
 * [[Network Security Monitoring|Term-Network-Security-Monitoring]] - Collection and analysis of network data for security
 * [[Threat Hunting|Term-Threat-Hunting]] - Proactive search for threats that evade initial defenses
 * [[Indicators of Compromise|Term-Indicators-of-Compromise]] - Forensic data indicating system compromise
+* [[Network Traffic Analysis|Network-Traffic-Analysis]] - process of intercepting, recording, and examining network traffic 
 
 ## Hands-On Labs
 
