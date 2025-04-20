@@ -1,5 +1,3 @@
-# Course: Foundations of IT and Networking
-
 This course establishes the core technical infrastructure knowledge needed for cybersecurity professionals. You'll build your own home lab using virtualization, install operating systems, create virtual machines, and learn basic command line operations while gaining a solid understanding of computer hardware and networking fundamentals.
 
 ## Course Overview
