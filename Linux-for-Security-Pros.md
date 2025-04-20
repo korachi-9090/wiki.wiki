@@ -1,5 +1,3 @@
-# Course: Linux for Security Pros
-
 This course provides cybersecurity students with practical working knowledge of Linux, focusing specifically on security applications and tools. Students will learn to navigate, manage, and secure Linux systems with an emphasis on Kali Linux, the industry-standard penetration testing distribution used by security professionals worldwide.
 
 ## Course Overview
