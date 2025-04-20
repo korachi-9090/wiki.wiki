@@ -14,10 +14,10 @@ Learn advanced switching, static/dynamic routing, and wireless networking. This 
 
 ## Course Modules
 
-* [[Module-Advanced-Switching]]
-* [[Module-Dynamic-Routing-Protocols]]
-* [[Module-Network-Services]]
-* [[Module-Wireless-Networking]]
+* [[Advanced Switching|Module-Advanced-Switching]]
+* [[Dynamic Routing Protocols|Module-Dynamic-Routing-Protocols]]
+* [[Network Services|Module-Network-Services]]
+* [[Wireless Networking|Module-Wireless-Networking]]
 
 ## Learning Outcomes
 
@@ -32,20 +32,20 @@ By the end of this course, you will be able to:
 
 ## Key Terms
 
-* [[Term-VLAN]] - Virtual Local Area Network
-* [[Term-Trunk-Port]] - Switch port that carries multiple VLANs
-* [[Term-STP]] - Spanning Tree Protocol
-* [[Term-OSPF]] - Open Shortest Path First routing protocol
-* [[Term-RIPv2]] - Routing Information Protocol version 2
-* [[Term-WLAN]] - Wireless Local Area Network
+* [[VLAN|Term-VLAN]] - Virtual Local Area Network
+* [[Trunk Port|Term-Trunk-Port]] - Switch port that carries multiple VLANs
+* [[STP|Term-STP]] - Spanning Tree Protocol
+* [[OSPF|Term-OSPF]] - Open Shortest Path First routing protocol
+* [[RIPv2|Term-RIPv2]] - Routing Information Protocol version 2
+* [[WLAN|Term-WLAN]] - Wireless Local Area Network
 
-## Lab Exercises
+## Hands-On Labs
 
-* [[Lab-Configuring-VLANs-and-Trunking]]
-* [[Lab-Implementing-Inter-VLAN-Routing]]
-* [[Lab-Configuring-Dynamic-Routing-OSPF]]
-* [[Lab-Configuring-Dynamic-Routing-RIPv2]]
-* [[Lab-Setting-Up-Wireless-Access-Point]]
+* [[Configuring VLANs and Trunking|Lab-Configuring-VLANs-and-Trunking]]
+* [[Implementing Inter-VLAN Routing|Lab-Implementing-Inter-VLAN-Routing]]
+* [[Configuring Dynamic Routing with OSPF|Lab-Configuring-Dynamic-Routing-OSPF]]
+* [[Configuring Dynamic Routing with RIPv2|Lab-Configuring-Dynamic-Routing-RIPv2]]
+* [[Setting Up a Wireless Access Point|Lab-Setting-Up-Wireless-Access-Point]]
 
 ## Required Materials
 
@@ -55,10 +55,10 @@ By the end of this course, you will be able to:
 
 ## Additional Resources
 
-* [[Resource-Cisco-CCNA-Study-Materials]]
-* [[Resource-Advanced-Switching-Configuration-Guide]]
-* [[Resource-OSPF-Troubleshooting-Checklist]]
+* [[Cisco CCNA Study Materials|Resource-Cisco-CCNA-Study-Materials]]
+* [[Advanced Switching Configuration Guide|Resource-Advanced-Switching-Configuration-Guide]]
+* [[OSPF Troubleshooting Checklist|Resource-OSPF-Troubleshooting-Checklist]]
 
 ---
 
-[[Back to Quarter 2|Quarter-2-Networking-Deep-Dive-and-Security-Basics|Back to Quarter 2]] | [[Course-Network-Security-Essentials|Next Course: Network Security Essentials]]
+[[Back to Quarter 2|Quarter-2-Networking-Deep-Dive-and-Security-Basics]] | [[Next Course: Network Security Essentials|Course-Network-Security-Essentials]]
