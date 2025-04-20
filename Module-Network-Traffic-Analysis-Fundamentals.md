@@ -96,7 +96,43 @@ Layer | Name | Protocol Examples | Analyzable Elements
 <ul>
 <li>Complete [[Wireshark Fundamentals Lab|Assessment-Wireshark-Fundamentals]]</li>
 <li>Complete [[Protocol Identification Challenge|Assessment-Protocol-Identification]]</li>
-<li>Complete</li>
-</ul></body></html><!--EndFragment-->
+<li>Complete [[Traffic Pattern Analysis Exercise|Assessment-Traffic-Pattern-Analysis]]</li>
+</ul>
+<h2>Security Implications</h2>
+<p>Understanding network traffic is critical for several security functions:</p>
+<h3>Threat Detection</h3>
+<ul>
+<li>Identifying command and control (C2) communications</li>
+<li>Detecting data exfiltration attempts</li>
+<li>Recognizing scanning and reconnaissance activity</li>
+<li>Identifying malware communications</li>
+</ul>
+<h3>Incident Response</h3>
+<ul>
+<li>Determining attack timeline and methods</li>
+<li>Identifying affected systems</li>
+<li>Assessing impact and damage</li>
+<li>Gathering evidence for forensic investigation</li>
+</ul>
+<h3>Security Monitoring</h3>
+<ul>
+<li>Establishing normal network behavior baselines</li>
+<li>Detecting anomalies and suspicious activities</li>
+<li>Verifying security control effectiveness</li>
+<li>Identifying potential vulnerabilities</li>
+</ul>
+<h2>Common Network-Based Threats</h2>
+<p>Network traffic analysis helps identify various threats:</p>
+<ul>
+<li><strong>Malware Communication</strong>: C2 traffic, beaconing, unusual protocols</li>
+<li><strong>Data Exfiltration</strong>: Large outbound transfers, unusual destinations</li>
+<li><strong>Lateral Movement</strong>: Internal scanning, unusual SMB/RDP traffic</li>
+<li><strong>Account Compromise</strong>: Failed login attempts, unusual authentication times</li>
+<li><strong>DDoS Attacks</strong>: Traffic floods, amplification patterns</li>
+<li><strong>DNS-based Attacks</strong>: DNS tunneling, unusual query patterns</li>
+<li><strong>Web-based Attacks</strong>: SQL injection patterns, XSS attempts</li>
+</ul>
+<hr>
+<p>[[Back to Course: Packet Analysis &amp; Threat Hunting|Course-Packet-Analysis-and-Threat-Hunting]] | [[Next Module: Protocol Analysis and Dissection|Module-Protocol-Analysis-and-Dissection]]</p></body></html><!--EndFragment-->
 </body>
 </html>
