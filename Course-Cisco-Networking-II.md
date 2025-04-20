@@ -61,4 +61,4 @@ By the end of this course, you will be able to:
 
 ---
 
-[[Quarter-2-Networking-Deep-Dive-and-Security-Basics|Back to Quarter 2]] | [[Course-Network-Security-Essentials|Next Course: Network Security Essentials]]
+[[Back to Quarter 2|Quarter-2-Networking-Deep-Dive-and-Security-Basics|Back to Quarter 2]] | [[Course-Network-Security-Essentials|Next Course: Network Security Essentials]]
