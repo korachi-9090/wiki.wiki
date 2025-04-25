@@ -45,4 +45,4 @@ The Open Systems Interconnection (OSI) model is a conceptual framework that stan
 * [[Layer Interface Points]]
 
 ---
-[[Network Models and OSI|Back to Network Models and OSI]]
+[[Back to Network Models and OSI|Network Models and OSI]]
