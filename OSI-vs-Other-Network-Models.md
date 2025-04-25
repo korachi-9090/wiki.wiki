@@ -65,9 +65,9 @@ While the OSI Reference Model provides a comprehensive theoretical framework, ot
 - Cross-model understanding aids in protocol analysis
 
 ## Related Topics
-* [[OSI Model History and Development|OSI Model History]]
-* [[TCP/IP Protocol Suite|TCP/IP Model]]
-* [[Network Models and OSI|Network Models Overview]]
+* [[OSI Model History|OSI Model History and Development]]
+* [[TCP/IP Model|TCP/IP Protocol Suite]]
+* [[Network Models Overview|Network Models and OSI]]
 
 ---
-[[OSI Reference Model|Back to OSI Reference Model]]
+[[Back to OSI Reference Model|OSI Reference Model]]
