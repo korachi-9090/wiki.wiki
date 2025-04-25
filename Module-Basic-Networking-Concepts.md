@@ -5,12 +5,12 @@ This module introduces the fundamental principles of computer networking, provid
 Computer networking forms the backbone of modern IT infrastructure. Understanding how networks function, how data moves between systems, and the underlying protocols is critical for cybersecurity professionals who need to protect networks from threats and vulnerabilities.
 
 ## Topics Covered
-* [[Topic-Network-Models-and-OSI]]
-* [[Topic-TCP-IP-Protocol-Suite]]
-* [[Topic-Network-Devices]]
-* [[Topic-IP-Addressing]]
-* [[Topic-Subnetting-Basics]]
-* [[Topic-Network-Services]]
+* [[Network Models and OSI]]
+* [[TCP/IP Protocol Suite]]
+* [[Network Devices]]
+* [[IP Addressing]]
+* [[Subnetting Basics]]
+* [[Network Services]]
 
 ## Key Concepts
 ### What is a Computer Network?
@@ -24,28 +24,28 @@ A computer network is a collection of computing devices connected together to sh
 * Monitoring network traffic for threat detection
 
 ## Hands-on Activities
-* [[Activity-Analyzing-Network-Components]]
-* [[Activity-IP-Configuration]]
-* [[Activity-Subnetting-Practice]]
-* [[Activity-Using-Network-Tools]]
-* [[Activity-Packet-Capture-Basics]]
+* [[Analyzing Network Components]]
+* [[IP Configuration]]
+* [[Subnetting Practice]]
+* [[Using Network Tools]]
+* [[Packet Capture Basics]]
 
 ## Related Terms
-* [[Term-Network-Protocol]]
-* [[Term-IP-Address]]
-* [[Term-Subnet-Mask]]
-* [[Term-Network-Topology]]
-* [[Term-VLAN]]
+* [[Network Protocol]]
+* [[IP Address]]
+* [[Subnet Mask]]
+* [[Network Topology]]
+* [[VLAN]]
 
 ## Visual References
-* [[Diagram-OSI-Model]]
-* [[Diagram-Network-Topologies]]
-* [[Diagram-TCP-IP-Stack]]
-* [[Diagram-IP-Addressing-and-Subnetting]]
+* [[OSI Model]]
+* [[Network Topologies]]
+* [[TCP/IP Stack]]
+* [[IP Addressing and Subnetting]]
 
 ## Assessment
-* Complete [[Lab-Basic-Network-Configuration]]
-* Complete [[Lab-Subnetting-Practice]]
+* Complete [[Basic Network Configuration]]
+* Complete [[Subnetting Practice]]
 
 ---
 [[Course-Foundations-of-IT-and-Networking]] | [[Module-Command-Line-Essentials|Next Module: Command Line Essentials]]
