@@ -65,3 +65,36 @@ In the TCP/IP model, Presentation layer functions are typically incorporated int
 
 ### Character Encoding Example
 Converting ASCII text to Unicode for international support:
+ASCII: "Hello" = 48 65 6C 6C 6F
+UTF-16: "Hello" = 0048 0065 006C 006C 006F
+
+### TLS Handshake Simplified
+
+Client Hello (with supported cipher suites)
+Server Hello (with selected cipher suite)
+Server sends certificate
+Key exchange
+Secure symmetric communication begins
+
+
+## Interaction with Other Layers
+- Receives data from the **Session Layer** (Layer 5) for processing before passing to Application
+- Delivers processed data to the **Application Layer** (Layer 7)
+- Abstracts presentation details from the lower layers
+
+## Troubleshooting
+Presentation layer issues often manifest as:
+- Character encoding problems (garbled text)
+- Image or media display failures
+- SSL/TLS certificate errors
+- Data appearing corrupted after transmission
+- Incompatible file formats
+
+## Related Topics
+* [[Data Compression Techniques|Compression Methods]]
+* [[Encryption Fundamentals|Encryption Basics]]
+* [[Character Encodings|Text Representation]]
+* [[SSL/TLS Deep Dive|TLS Protocol]]
+
+---
+[[Back to OSI Reference Model|OSI Reference Model]]
